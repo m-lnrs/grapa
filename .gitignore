@@ -1,0 +1,9 @@
+/csv/*.csv
+/siga/siga.csv
+/siga/patch.csv
+/siga/siga_patch.csv
+/timetables/turmas.csv
+/timetables/horario.xml
+/timetables/integracao.csv
+/timetables/professores.csv
+/siga/exemplo/siga_patch.csv

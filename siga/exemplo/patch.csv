@@ -1,0 +1,194 @@
+turma;codigo;nome;grupo;professor;tipo;alunos;cancelados;trancados;desistentes
+AGR;AAG009;Administração Geral;A;Docente 19;PRESENCIAL;31;0;0;0
+AGR;AGA016;Gestão Ambiental;A;Docente 38;PRESENCIAL;21;0;0;0
+AGR;AGE009;Planejamento Estratégico;A;Docente 47;PRESENCIAL;21;0;0;0
+AGR;AGQ004;Gestão da Qualidade e Certificação;A;Docente 76;PRESENCIAL;27;0;0;0
+AGR;AGR007;Fundamentos de Gestão de Pessoas;A;Docente 19;PRESENCIAL;20;0;0;0
+AGR;BAA001;Agricultura de Precisão;A;Docente 31;PRESENCIAL;20;0;0;0
+AGR;BAA002;Agricultura Orgânica;A;Docente 38;PRESENCIAL;23;0;0;0
+AGR;BAD001;Defesa Sanitária e Fitossanitária;A;Docente 38;PRESENCIAL;21;0;0;0
+AGR;BAF002;Tecnologias Florestais;A;Docente 38;PRESENCIAL;23;0;0;0
+AGR;BAP003;Tecnologia de Produção Vegetal I;A;Docente 27;PRESENCIAL;30;0;0;0
+AGR;BAP004;Tecnologia de Produção Vegetal II;A;Docente 27;PRESENCIAL;27;0;0;0
+AGR;BMS010;Saúde e Segurança Ocupacional;A;Docente 22;PRESENCIAL;20;0;0;0
+AGR;BVP001;Tecnologia de Produção Animal I;A;Docente 29;PRESENCIAL;28;0;0;0
+AGR;BVP002;Tecnologia de Produção Animal II;A;Docente 29;PRESENCIAL;26;0;0;0
+AGR;CCC003;Custos e Orçamentos no Agronegócio;A;Docente 49;PRESENCIAL;20;0;0;0
+AGR;CCF001;Análise Financeira;A;Docente 49;PRESENCIAL;21;0;0;0
+AGR;CCG008;Contabilidade;A;Docente 49;PRESENCIAL;23;0;0;0
+AGR;CEA002;Economia e Políticas Agrícolas;A;Docente 47;PRESENCIAL;23;0;0;0
+AGR;CEA003;Associativismo e Cooperativismo;A;Docente 27;PRESENCIAL;28;0;0;0
+AGR;CEA005;Arranjos Produtivos;A;Docente 31;PRESENCIAL;23;0;0;0
+AGR;CEC001;Comercialização;A;Docente 49;PRESENCIAL;22;0;0;0
+AGR;CEF002;Fundamentos do Agronegócio;A;Docente 31;PRESENCIAL;27;0;0;0
+AGR;CEI103;Comércio internacional;A;Docente 47;PRESENCIAL;29;0;0;0
+AGR;DND001;Noções de Direito;A;Docente 16;PRESENCIAL;17;0;0;0
+AGR;ECI001;Infraestrutura do Agronegócio;A;Docente 31;PRESENCIAL;20;0;0;0
+AGR;EGP001;Gerenciamento de Projetos;A;Docente 22;PRESENCIAL;23;0;0;0
+AGR;EPI101;Produção Agroindustrial I;A;Docente 13;PRESENCIAL;21;0;0;0
+AGR;EPI102;Produção Agroindustrial II;A;Docente 22;PRESENCIAL;19;0;0;0
+AGR;INF106;Informática Aplicada ao Agronegócio;A;Docente 26;PRESENCIAL;32;0;0;0
+AGR;ISI006;Sistemas de Informação no Agronegócio;A;Docente 26;PRESENCIAL;20;0;0;0
+AGR;JAA001;Logística no Agronegócio;A;Docente 19;PRESENCIAL;20;0;0;0
+AGR;LIN100;Inglês I;A;Docente 50;PRESENCIAL;27;0;0;0
+AGR;LIN200;Inglês II;A;Docente 50;PRESENCIAL;29;0;0;0
+AGR;LIN300;Inglês III;A;Docente 50;PRESENCIAL;19;0;0;0
+AGR;LIN400;Inglês IV;A;Docente 50;PRESENCIAL;18;0;0;0
+AGR;LIN500;Inglês V;A;Docente 44;PRESENCIAL;21;0;0;0
+AGR;LIN600;Inglês VI;A;Docente 44;PRESENCIAL;29;0;0;0
+AGR;LPO101;Português;A;Docente 78;PRESENCIAL;29;0;0;0
+AGR;MAF101;Matemática Financeira;A;Docente 49;PRESENCIAL;26;0;0;0
+AGR;MCA015;Cálculo;A;Docente 45;PRESENCIAL;38;0;0;0
+AGR;MET020;Estatística Básica;A;Docente 46;PRESENCIAL;31;0;0;0
+AGR;MPO101;Pesquisa Operacional;A;Docente 32;PRESENCIAL;18;0;0;0
+AGR;PAM002;Marketing;A;Docente 6;PRESENCIAL;24;0;0;0
+AGR;TAG001;Tópicos Avançados no Agronegócio;A;Docente 38;PRESENCIAL;22;0;0;0
+AGR;TBA101;Projeto de Agronegócio I;A;Docente 13;PRESENCIAL;18;0;0;0
+AGR;TBA102;Projeto de Agronegócio II;A;Docente 29;PRESENCIAL;20;0;0;0
+AGR;TBA103;Projeto de Agronegócio III;A;Docente 22;PRESENCIAL;21;0;0;0
+AGR;TES001;Estágio Supervisionado;A;Docente 31;PRESENCIAL;15;0;0;0
+AGR;TTG001;Metodologia da Pesquisa Científico-Tecnológica;A;Docente 26;PRESENCIAL;23;0;0;0
+AGR;TTG003;Trabalho de Graduação I;A;Docente 13;PRESENCIAL;15;0;0;0
+AGR;TTG103;Trabalho de Graduação II;A;Docente 13;PRESENCIAL;24;0;0;0
+ADS;COM141;Comunicação e Expressão;A;Docente 26;PRESENCIAL;33;0;0;0
+ADS;IAC012;Arquitetura e Organização de Computadores;A;Docente 15;PRESENCIAL;34;0;0;0
+ADS;IAL027;Algoritmos e Lógica de Programação;A;Docente 41;PRESENCIAL;34;0;0;0
+ADS;IBD053;Banco de Dados I;A;Docente 33;PRESENCIAL;32;0;0;0
+ADS;IES036;Engenharia de Software I;A;Docente 35;PRESENCIAL;33;0;0;0
+ADS;IES037;Engenharia de Software II;A;Docente 33;PRESENCIAL;31;0;0;0
+ADS;ILP215;Linguagem de Programação I;A;Docente 5;PRESENCIAL;33;0;0;0
+ADS;ING401;Inglês I;A;Docente 44;PRESENCIAL;27;0;0;0
+ADS;ING402;Inglês II;A;Docente 58;PRESENCIAL;15;0;0;0
+ADS;ISG041;Compliance e Segurança da Informação;A;Docente 11;PRESENCIAL;32;0;0;0
+ADS;ISO030;Sistemas Operacionais;A;Docente 39;PRESENCIAL;35;0;0;0
+ADS;ISW082;Desenvolvimento Web;A;Docente 30;PRESENCIAL;31;0;0;0
+ADS;PDS001;Projeto Integrador em Análise e Desenvolvimento de Sistemas I;A;Docente 37;PRESENCIAL;35;0;0;0
+ADS;PDS002;Projeto Integrador em Análise e Desenvolvimento de Sistemas II;A;Docente 30;PRESENCIAL;31;0;0;0
+ADS;AGO005;Gestão de Projetos;A;Docente 14;PRESENCIAL;35;0;0;0
+ADS;AGR101;Gestão de Equipes;A;Docente 76;PRESENCIAL;35;0;0;0
+ADS;CEE002;Empreendedorismo;A;Docente 70;PRESENCIAL;30;0;0;0
+ADS;CEF100;Economia e Finanças;A;Docente 47;PRESENCIAL;31;0;0;0
+ADS;HSO003;Ética e Responsabilidade Profissional;A;Docente 76;PRESENCIAL;33;0;0;0
+ADS;HST002;Sociedade e Tecnologia;A;Docente 76;PRESENCIAL;26;0;0;0
+ADS;IBD002;Banco de Dados;A;Docente 84;PRESENCIAL;28;0;0;0
+ADS;IBD100;Laboratório de Banco de Dados (Escolha 1);A;Docente 40;PRESENCIAL;45;0;0;0
+ADS;IED001;Estruturas de Dados;A;Docente 79;PRESENCIAL;29;0;0;0
+ADS;IES200;Engenharia de Software II;A;Docente 11;PRESENCIAL;29;0;0;0
+ADS;IES300;Engenharia de Software III;A;Docente 35;PRESENCIAL;26;0;0;0
+ADS;IES301;Laboratório de Engenharia de Software;A;Docente 37;PRESENCIAL;25;0;0;0
+ADS;IHC001;Interação Humano Computador;A;Docente 37;PRESENCIAL;27;0;0;0
+ADS;IIA002;Inteligência Artificial (Escolha 3);A;Docente 24;PRESENCIAL;38;0;0;0
+ADS;ILP007;Programação Orientada a Objetos;A;Docente 79;PRESENCIAL;33;0;0;0
+ADS;ILP508;Eletiva - Programação WEB;A;Docente 30;PRESENCIAL;33;0;0;0
+ADS;ILP540;Eletiva - Linguagem de Programação IV - INTERNET;A;Docente 40;PRESENCIAL;38;0;0;0
+ADS;IRC008;Redes de Computadores;A;Docente 20;PRESENCIAL;26;0;0;0
+ADS;ISG003;Segurança da Informação;A;Docente 82;PRESENCIAL;26;0;0;0
+ADS;ISO100;Sistemas Operacionais I;A;Docente 79;PRESENCIAL;28;0;0;0
+ADS;ISO200;Sistemas Operacionais II;A;Docente 35;PRESENCIAL;26;0;0;0
+ADS;ITE002;Tópicos Especiais em Informática (Escolha 2);A;Docente 74;PRESENCIAL;37;0;0;0
+ADS;ITI004;Gestão e Governança de Tecnologia da Informação;A;Docente 65;PRESENCIAL;35;0;0;0
+ADS;LIN300;Inglês III;A;Docente 36;PRESENCIAL;20;0;0;0
+ADS;LIN400;Inglês IV;A;Docente 44;PRESENCIAL;14;0;0;0
+ADS;LIN500;Inglês V;A;Docente 44;PRESENCIAL;21;0;0;0
+ADS;LIN600;Inglês VI;A;Docente 36;PRESENCIAL;31;0;0;0
+ADS;MET100;Estatística Aplicada;A;Docente 46;PRESENCIAL;34;0;0;0
+ADS;MPL001;Programação Linear e Aplicações;A;Docente 45;PRESENCIAL;28;0;0;0
+ADS;TES001;Estágio Supervisionado;A;Docente 57;PRESENCIAL;36;0;0;0
+ADS;TTG001;Metodologia da Pesquisa Científico-Tecnológica;A;Docente 26;PRESENCIAL;27;0;0;0
+ADS;TTG003;Trabalho de Graduação I;A;Docente 11;PRESENCIAL;33;0;0;0
+ADS;TTG103;Trabalho de Graduação II;A;Docente 11;PRESENCIAL;55;0;0;0
+SEG;AGI100;Gestão Empresarial em Tecnologia da Informação;A;Docente 19;PRESENCIAL;33;1;0;0
+SEG;CEE002;Empreendedorismo;A;Docente 70;PRESENCIAL;36;0;0;0
+SEG;DDI003;Direito e Ética Profissional na Sociedade da Informação;A;Docente 16;PRESENCIAL;29;0;0;0
+SEG;IAC001;Arquitetura e Organização de Computadores;A;Docente 24;PRESENCIAL;30;1;0;0
+SEG;IBD001;Fundamentos de Banco de Dados;A;Docente 3;PRESENCIAL;28;0;0;0
+SEG;IES004;Desenvolvimento de Sistemas;A;Docente 57;PRESENCIAL;23;0;0;0
+SEG;IES005;Desenvolvimento Seguro de Sistemas;A;Docente 57;PRESENCIAL;26;0;0;0
+SEG;ILP200;Programação I;A;Docente 41;PRESENCIAL;36;1;0;0
+SEG;IRC011;Protocolos e Roteamento em Redes de Computadores;A;Docente 42;PRESENCIAL;23;0;0;0
+SEG;IRC012;Infraestrutura Física em Redes de Computadores;A;Docente 39;PRESENCIAL;24;0;0;0
+SEG;IRC013;Planejamento e Implementação de Serviços em Redes de Computadores;A;Docente 81;PRESENCIAL;25;0;0;0
+SEG;IRC014;Metodologia de Projeto de Redes de Computadores;A;Docente 39;PRESENCIAL;29;0;0;0
+SEG;IRC015;Gerenciamento de Redes de Computadores;A;Docente 42;PRESENCIAL;28;0;0;0
+SEG;IRC701;Tecnologias de Redes de Computadores;A;Docente 39;PRESENCIAL;35;0;0;0
+SEG;ISA102;Auditoria de Sistemas de Informações;A;Docente 83;PRESENCIAL;29;0;0;0
+SEG;ISG005;Princípios de Segurança da Informação;A;Docente 82;PRESENCIAL;41;0;0;0
+SEG;ISG006;Análise e Gestão de Riscos em Segurança da Informação;A;Docente 82;PRESENCIAL;26;0;0;0
+SEG;ISG007;Criptografia;A;Docente 81;PRESENCIAL;22;0;0;0
+SEG;ISG008;Fator Humano em Segurança da Informação;A;Docente 2;PRESENCIAL;22;0;0;0
+SEG;ISG009;Políticas de Segurança da Informação;A;Docente 83;PRESENCIAL;23;0;0;0
+SEG;ISG010;Resposta a Incidentes e Plano de Continuidade de Negócios;A;Docente 20;PRESENCIAL;28;0;0;0
+SEG;ISG011;Segurança em Sistemas Operacionais e Redes de Computadores I;A;Docente 24;PRESENCIAL;31;0;0;0
+SEG;ISG012;Segurança em Sistemas Operacionais e Redes de Computadores II;A;Docente 57;PRESENCIAL;31;0;0;0
+SEG;ISG013;Segurança em Bancos de Dados;A;Docente 84;PRESENCIAL;30;0;0;0
+SEG;ISG014;Perícia Forense em Segurança da Informação;A;Docente 11;PRESENCIAL;30;0;0;0
+SEG;ISG015;Estudos Avançados em Segurança da Informação;A;Docente 8;PRESENCIAL;31;0;0;0
+SEG;ISG016;Gestão de Segurança da Informação;A;Docente 84;PRESENCIAL;32;0;0;0
+SEG;ISO001;Sistemas Operacionais;A;Docente 28;PRESENCIAL;34;0;0;0
+SEG;ISO003;Administração de Sistemas Operacionais de Redes;A;Docente 11;PRESENCIAL;26;0;0;0
+SEG;ISO103;Laboratório de Administração de Sistemas Operacionais de Redes;A;Docente 15;PRESENCIAL;25;0;0;0
+SEG;ITI010;Tecnologia da Informação nas Organizações;A;Docente 21;PRESENCIAL;35;1;0;0
+SEG;ITI011;Diagnóstico e Solução de Problemas de Tecnologia da Informação;A;Docente 26;PRESENCIAL;33;0;0;0
+SEG;ITI204;Governança de Tecnologia da Informação;A;Docente 20;PRESENCIAL;24;0;0;0
+SEG;LIN100;Inglês I;A;Docente 44;PRESENCIAL;23;1;0;0
+SEG;LIN200;Inglês II;A;Docente 44;PRESENCIAL;21;0;0;0
+SEG;LIN300;Inglês III;A;Docente 44;PRESENCIAL;19;0;0;0
+SEG;LIN400;Inglês IV;A;Docente 44;PRESENCIAL;19;0;0;0
+SEG;LIN500;Inglês V;A;Docente 44;PRESENCIAL;26;0;0;0
+SEG;LIN600;Inglês VI;A;Docente 36;PRESENCIAL;28;0;0;0
+SEG;LPO100;Português I;A;Docente 78;PRESENCIAL;33;1;0;0
+SEG;LPO200;Português II;A;Docente 36;PRESENCIAL;37;0;0;0
+SEG;MET003;Probabilidade e Estatística;A;Docente 55;PRESENCIAL;43;0;0;0
+SEG;MMD001;Matemática Discreta;A;Docente 10;PRESENCIAL;32;1;0;0
+SEG;TES001;Estágio Supervisionado;A;Docente 7;PRESENCIAL;27;0;0;0
+SEG;TTG001;Metodologia da Pesquisa Científico-Tecnológica;A;Docente 26;PRESENCIAL;24;0;0;0
+SEG;TTG003;Trabalho de Graduação I;A;Docente 42;PRESENCIAL;28;0;0;0
+SEG;TTG101;Projeto de Trabalho de Graduação I;A;Docente 16;PRESENCIAL;33;0;0;0
+SEG;TTG102;Projeto de Trabalho de Graduação II;A;Docente 15;PRESENCIAL;27;0;0;0
+SEG;TTG103;Trabalho de Graduação II;A;Docente 42;PRESENCIAL;27;0;0;0
+TCD;DDI008;Aspectos Legais e Éticos em Ciência de Dados;A;Docente 16;PRESENCIAL;22;0;0;0
+TCD;ECD001;Estágio Supervisionado em Ciência de Dados;A;Docente 54;PRESENCIAL;25;0;0;0
+TCD;ECN008;Economia da Informação, Inovação e Negócios Disruptivos;A;Docente 47;PRESENCIAL;38;0;0;0
+TCD;EPG014;Gestão Ágil de Projetos;A;Docente 14;PRESENCIAL;35;0;0;0
+TCD;EST023;Estatística Descritiva;A;Docente 46;PRESENCIAL;40;0;0;0
+TCD;EST024;Estatística Indutiva;A;Docente 46;PRESENCIAL;28;0;0;0
+TCD;EST025;Teoria do Aprendizado Estatístico;A;Docente 32;PRESENCIAL;27;0;0;0
+TCD;IAL008;Infraestrutura para Big Data;A;Docente 15;PRESENCIAL;26;0;0;0
+TCD;IBD012;Bancos e Armazéns de Dados;A;Docente 84;PRESENCIAL;24;0;0;0
+TCD;IBD013;Banco de Dados Não Relacionais;A;Docente 54;PRESENCIAL;15;0;0;0
+TCD;ICD001;Princípios de Ciência de Dados;A;Docente 84;PRESENCIAL;34;0;0;0
+TCD;ICD002;Algoritmos e Introdução à Computação;A;Docente 25;PRESENCIAL;34;0;0;0
+TCD;ICD003;Ciência de Dados e Marketing Digital;A;Docente 21;PRESENCIAL;36;0;0;0
+TCD;ICD004;Análise de Algoritmos;A;Docente 55;PRESENCIAL;30;0;0;0
+TCD;ICD005;Inteligência Computacional;A;Docente 53;PRESENCIAL;27;0;0;0
+TCD;ICD006;Aprendizado de Máquina I;A;Docente 54;PRESENCIAL;13;0;0;0
+TCD;ICD007;Aprendizado de Máquina II;A;Docente 48;PRESENCIAL;27;0;0;0
+TCD;ICD008;Introdução a Ciência Cognitiva;A;Docente 48;PRESENCIAL;15;0;0;0
+TCD;ICD009;Otimização Combinatória;A;Docente 55;PRESENCIAL;14;0;0;0
+TCD;ICD010;Análise Preditiva;A;Docente 46;PRESENCIAL;27;0;0;0
+TCD;ICD011;Paradigmas e Tecnologias Emergentes em Ciência de Dados;A;Docente 53;PRESENCIAL;27;0;0;0
+TCD;IED003;Estrutura de Dados;A;Docente 74;PRESENCIAL;33;0;0;0
+TCD;ING013;Inglês I;A;Docente 36;PRESENCIAL;28;0;0;0
+TCD;ING014;Inglês II;A;Docente 36;PRESENCIAL;22;0;0;0
+TCD;ING015;Inglês III;A;Docente 36;PRESENCIAL;17;0;0;0
+TCD;ING016;Inglês IV;A;Docente 36;PRESENCIAL;23;0;0;0
+TCD;ING017;Inglês V;A;Docente 36;PRESENCIAL;10;0;0;0
+TCD;ING018;Inglês VI;A;Docente 36;PRESENCIAL;18;0;0;0
+TCD;LCD001;Linguagens e seus Códigos I;A;Docente 50;PRESENCIAL;23;0;0;0
+TCD;LCD002;Linguagens e seus Códigos II;A;Docente 75;PRESENCIAL;27;0;0;0
+TCD;LCD003;Processamento de Linguagem Natural;A;Docente 79;PRESENCIAL;15;0;0;0
+TCD;MAG003;Álgebra Linear;A;Docente 45;PRESENCIAL;42;0;0;0
+TCD;MAT016;Matemática Básica;A;Docente 12;PRESENCIAL;37;0;0;0
+TCD;MAT017;Cálculo;A;Docente 12;PRESENCIAL;23;0;0;0
+TCD;MAT018;Lógica Matemática;A;Docente 45;PRESENCIAL;27;0;0;0
+TCD;MPC006;Metodologia da Pesquisa Científico-Tecnológica;A;Docente 37;PRESENCIAL;33;0;0;0
+TCD;MPC007;Produção de Textos Acadêmico-Científicos I;A;Docente 75;PRESENCIAL;35;0;0;0
+TCD;MPC008;Produção de Textos Acadêmico-Científicos II;A;Docente 26;PRESENCIAL;32;0;0;0
+TCD;PCD001;Projeto Integrador I;A;Docente 25;PRESENCIAL;38;0;0;0
+TCD;PCD002;Projeto Integrador II;A;Docente 32;PRESENCIAL;28;0;0;0
+TCD;PCD003;Projeto Integrador III;A;Docente 14;PRESENCIAL;26;0;0;0
+TCD;PCD004;Projeto Integrador IV;A;Docente 32;PRESENCIAL;18;0;0;0
+TCD;PCD005;Projeto Integrador V;A;Docente 32;PRESENCIAL;28;0;0;0
+TCD;RHL007;Empreendedorismo e Transformação Digital;A;Docente 49;PRESENCIAL;24;0;0;0
+TCD;TCD001;Trabalho de Graduação em Ciência de Dados I;A;Docente 12;PRESENCIAL;22;0;0;0
+TCD;TCD002;Trabalho de Graduação em Ciência de Dados II;A;Docente 12;PRESENCIAL;27;0;0;0

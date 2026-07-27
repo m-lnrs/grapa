@@ -1,0 +1,252 @@
+turma;codigo;nome;abr;alunos;sala
+1 AGR;AAG009;Administração Geral;ADM Geral;0;312
+1 AGR;BAP003;Tecnologia de Produção Vegetal I;Tec. Produção Veg. I;0;312
+1 AGR;BVP001;Tecnologia de Produção Animal I;Tec. Produção Ani. I;0;312
+1 AGR;CEF002;Fundamentos do Agronegócio;Fundament. Agro.;0;312
+1 AGR;INF106;Informática Aplicada ao Agronegócio;Inform. Aplic. Agro.;0;110
+1 AGR;LIN100;Inglês I;Inglês I;0;312
+1 AGR;LPO101;Português;Português;0;312
+1 AGR;MCA015;Cálculo;Cálculo;0;312
+2 AGR;AGQ004;Gestão da Qualidade e Certificação;Gest. Quali. Cert.;0;311
+2 AGR;BAP004;Tecnologia de Produção Vegetal II;Tec. Produção Veg. II;0;311
+2 AGR;BVP002;Tecnologia de Produção Animal II;Tec. Produção Ani. II;0;311
+2 AGR;CEA002;Economia e Políticas Agrícolas;Econ. Pol. Agríc.;0;311
+2 AGR;CEA003;Associativismo e Cooperativismo;Associat. Cooperat.;0;311
+2 AGR;LIN200;Inglês II;Inglês II;0;311
+2 AGR;MET020;Estatística Básica;Estatística Básica;0;311
+2 AGR;TTG001;Metodologia da Pesquisa Científico-Tecnológica;Met. da Pesquisa Cien.-Tec.;0;311
+3 AGR;BAA001;Agricultura de Precisão;Agricult. Precisão;0;310
+3 AGR;BAD001;Defesa Sanitária e Fitossanitária;Defesa Sanit. Fitossanit.;0;310
+3 AGR;BMS010;Saúde e Segurança Ocupacional;Saúde Seg. Ocupacional;0;310
+3 AGR;CCG008;Contabilidade;Contabilidade;0;310
+3 AGR;ECI001;Infraestrutura do Agronegócio;Infra. Agro.;0;310
+3 AGR;EPI101;Produção Agroindustrial I;Produção Agroindustrial I;0;310
+3 AGR;LIN300;Inglês III;Inglês III;0;310
+3 AGR;MAF101;Matemática Financeira;Matemática Financeira;0;310
+3 AGR;PAM002;Marketing;Marketing;0;310
+4 AGR;AGE009;Planejamento Estratégico;Planejamento Estratégico;0;309
+4 AGR;CCC003;Custos e Orçamentos no Agronegócio;Cust. Orçament. Agro.;0;309
+4 AGR;CCF001;Análise Financeira;Análise Financeira;0;309
+4 AGR;DND001;Noções de Direito;Noções de Direito;0;309
+4 AGR;EPI102;Produção Agroindustrial II;Produção Agroindustrial II;0;309
+4 AGR;LIN400;Inglês IV;Inglês IV;0;309
+4 AGR;MPO101;Pesquisa Operacional;Pesquisa Operacional;0;309
+4 AGR;TBA101;Projeto de Agronegócio I;Projeto Agro. I;0;309
+5 AGR;CEC001;Comercialização;Comercialização;0;308
+5 AGR;AGR007;Fundamentos de Gestão de Pessoas;Fundament. Gest. Pessoas;0;308
+5 AGR;AGA016;Gestão Ambiental;Gestão Ambiental;0;308
+5 AGR;LIN500;Inglês V;Inglês V;0;308
+5 AGR;JAA001;Logística no Agronegócio;Logística Agro.;0;308
+5 AGR;TBA102;Projeto de Agronegócio II;Projeto Agro. II;0;308
+5 AGR;ISI006;Sistemas de Informação no Agronegócio;Sist. Info. Agro.;0;308
+5 AGR;TAG001;Tópicos Avançados no Agronegócio;Tópic. Avan. Agro.;0;106
+6 AGR;BAA002;Agricultura Orgânica;Agricultura Orgânica;0;307
+6 AGR;CEA005;Arranjos Produtivos;Arranjos Produtivos;0;307
+6 AGR;CEI103;Comércio internacional;Comércio internacional;0;307
+6 AGR;EGP001;Gerenciamento de Projetos;Gerenc. Projet.;0;307
+6 AGR;LIN600;Inglês VI;Inglês VI;0;307
+6 AGR;TBA103;Projeto de Agronegócio III;Projeto Agro. III;0;307
+6 AGR;BAF002;Tecnologias Florestais;Tec. Florest.;0;307
+1 JGS;IJD021;Arte Digital I;Arte Digital I;0;
+1 JGS;IJD022;Engines de Jogos I;Engines Jogos I;0;
+1 JGS;LIN100;Inglês I;Inglês I;0;
+1 JGS;MMD001;Matemática Discreta;Matemática Discreta;0;
+1 JGS;TTG001;Metodologia da Pesquisa Científico-Tecnológica;Met. da Pesquisa Cien.-Tec.;0;
+1 JGS;LPO100;Português I;Português I;0;
+1 JGS;IJD001;Princípios de Jogos Digitais;Princ. Jogos Digitais;0;
+1 JGS;ILJ006;Programação;Programação I;0;
+2 JGS;IJD023;Engines de Jogos II;Engines Jogos II;0;
+2 JGS;IJD024;Arte Digital II;Arte Digital II;0;
+2 JGS;IJD025;Concept Art;Concept Art;0;
+2 JGS;IJD026;Introdução à Sonorização;Intro. Sonorização;0;
+2 JGS;ILJ007;Linguagem de Programação para Jogos;Ling. Prog. Jogos;0;
+2 JGS;LIN200;Inglês II;Inglês II;0;
+2 JGS;LPO200;Português II;Português II;0;
+2 JGS;MCA023;Cálculo Diferencial e Integral Aplicado à Tecnologia da Informação;Cálculo Difernc. Integ. Aplic. TI;0;
+3 JGS;IJD027;Engines de Jogos III;Engines Jogos III;0;
+3 JGS;IJD028;Banco de Dados para Engines de Jogos;BD Engine Jogos;0;
+3 JGS;IJD029;Modelagem Tridimensional;Modelagem 3D;0;
+3 JGS;IJD030;Game Design;Game Design;0;
+3 JGS;LIN300;Inglês III;Inglês III;0;
+3 JGS;LJD001;Ficção Interativa;Ficção Interativa;0;
+3 JGS;LJD003;Roteirização e Storyboard;Roteirização e Storyboard;0;
+4 JGS;CEE022;Empreendedorismo;Empreendedorismo;0;
+4 JGS;GJD001;Gestão de Projetos para Jogos;Gest. Projet. Jogos;0;
+4 JGS;IJD031;Texturização, Iluminação e Shader;Texturização, Ilum. Shader;0;
+4 JGS;IJD032;Escultura Digital;Escultura Digital;0;
+4 JGS;IJD033;Level Design;Level Design;0;
+4 JGS;IJD034;Ferramenta de Desenvolvimento WEB;Ferramen. Desenv. WEB;0;
+4 JGS;IJD039;Jogos Digitais para WEB;Jogos Digitais WEB;0;
+4 JGS;LIN400;Inglês IV;Inglês IV;0;
+5 JGS;FJD003;Laboratório Virtual de Física;Laboratório Virtual de Física;0;
+5 JGS;FJD036;Estrutura de Dados para Jogos;Estrutura de Dados;0;
+5 JGS;FJD037;Realidade Virtual e Aumentada;Realidade Virtual Aumentada;0;
+5 JGS;IJD035;Animação;Animação;0;
+5 JGS;LIN500;Inglês V;Inglês V;0;
+5 JGS;MJD003;Matemática Aplicada para Jogos;Matemática Aplic. Jogos;0;
+5 JGS;PJD001;Projeto Multidisciplinar I;Projeto Multidisciplinar I;0;
+6 JGS;DDI007;Direito e Ética Profissional;Dir. e Ética Prof. na Soc. da Info.;0;
+6 JGS;IHC103;Comportamento e Cognição para Jogos;Compor. e Cognição para Jogos;0;
+6 JGS;IJD036;Inteligência Artificial em Jogos;Inteligência Artificial;0;
+6 JGS;IJD037;Jogos Digitais para Dispositivos Móveis;Jogos Dig. para Disp. Móveis;0;
+6 JGS;IJD038;Tópicos Especiais em Jogos Digitais;Tópic. Esp. em Jogos Dig.;0;
+6 JGS;LIN600;Inglês VI;Inglês VI;0;
+6 JGS;MKJ001;Marketing Digital e Monetização para Jogos;Marketing e Monetização para Jogos;0;
+6 JGS;PJD002;Projeto Multidisciplinar II;Projeto Multidisciplinar II;0;
+1 SEG;AGI100;Gestão Empresarial em Tecnologia da Informação;Gest. Empresarial em TI;0;801
+1 SEG;IAC001;Arquitetura e Organização de Computadores;Arqui. e Org. de Computadores;0;801
+1 SEG;ILP200;Programação I;Programação I;0;103
+1 SEG;ITI010;Tecnologia da Informação nas Organizações;TI nas Organizações;0;109
+1 SEG;LIN100;Inglês I;Inglês I;0;801
+1 SEG;LPO100;Português I;Português I;0;801
+1 SEG;MMD001;Matemática Discreta;Matemática Discreta;0;801
+2 SEG;CEE002;Empreendedorismo;Empreendedorismo;0;
+2 SEG;IRC701;Tecnologias de Redes de Computadores;Tec. de Redes de Computadores;0;
+2 SEG;ISG005;Princípios de Segurança da Informação;Princípios de Seg. Info.;0;
+2 SEG;ISO001;Sistemas Operacionais;Sistemas Operacionais;0;601
+2 SEG;ITI011;Diagnóstico e Solução de Problemas de Tecnologia da Informação;Diag. e Sol. de Problemas de TI;0;
+2 SEG;LIN200;Inglês II;Inglês II;0;
+2 SEG;LPO200;Português II;Português II;0;
+2 SEG;MET003;Probabilidade e Estatística;Probabilidade e Estatística;0;
+3 SEG;IES004;Desenvolvimento de Sistemas;Desenvolvimento de Sistemas;0;107
+3 SEG;IRC011;Protocolos e Roteamento em Redes de Computadores;Prot. e Roteam. em Redes de Comp.;0;108
+3 SEG;ISG006;Análise e Gestão de Riscos em Segurança da Informação;Análise Gest. de Risc. em Seg. Info.;0;
+3 SEG;ISO003;Administração de Sistemas Operacionais de Redes;ADM SO Redes;0;
+3 SEG;ISO103;Laboratório de Administração de Sistemas Operacionais de Redes;Laboratório de ADM de SO de Redes;0;101
+3 SEG;ITI204;Governança de Tecnologia da Informação;Governança em TI;0;110
+3 SEG;LIN300;Inglês III;Inglês III;0;
+4 SEG;IES005;Desenvolvimento Seguro de Sistemas;Desenv. Seguro de Sistemas;0;107
+4 SEG;IRC012;Infraestrutura Física em Redes de Computadores;Infra. Física em Redes de Comp.;0;
+4 SEG;IRC013;Planejamento e Implementação de Serviços em Redes de Computadores;Plan. Impl. Serv. em Redes Comp.;0;107
+4 SEG;ISG007;Criptografia;Criptografia;0;108
+4 SEG;ISG008;Fator Humano em Segurança da Informação;Fator Humano em Seg. Info.;0;
+4 SEG;ISG009;Políticas de Segurança da Informação;Políticas de Seg. Info.;0;101
+4 SEG;LIN400;Inglês IV;Inglês IV;0;
+4 SEG;TTG001;Metodologia da Pesquisa Científico-Tecnológica;Met. da Pesquisa Cien.-Tec.;0;
+5 SEG;IBD001;Fundamentos de Banco de Dados;Fundamentos de BD;0;106
+5 SEG;IRC014;Metodologia de Projeto de Redes de Computadores;Met. de Projeto de Redes de Comp.;0;
+5 SEG;IRC015;Gerenciamento de Redes de Computadores;Gerenc. de Redes de Comp.;0;108
+5 SEG;ISA102;Auditoria de Sistemas de Informações;Auditoria em Sistemas de Info.;0;101
+5 SEG;ISG010;Resposta a Incidentes e Plano de Continuidade de Negócios;Resp. a Inci. e Plano Cont. Neg.;0;110
+5 SEG;ISG011;Segurança em Sistemas Operacionais e Redes de Computadores I;Seg. em SO e Redes Comp. I;0;601
+5 SEG;LIN500;Inglês V;Inglês V;0;
+5 SEG;TTG101;Projeto de Trabalho de Graduação I;Projeto de Trab. Graduação I;0;
+6 SEG;DDI003;Direito e Ética Profissional na Sociedade da Informação;Dir. e Ética Prof. na Soc. da Info.;0;
+6 SEG;ISG012;Segurança em Sistemas Operacionais e Redes de Computadores II;Seg. em SO e Redes Comp. II;0;107
+6 SEG;ISG013;Segurança em Banco de Dados;Segurança em BD;0;105
+6 SEG;ISG014;Perícia Forense em Segurança da Informação;Perícia Forense em Seg. Info.;0;110
+6 SEG;ISG015;Estudos Avançados em Segurança da Informação;Estudos Avançados em Seg. Info.;0;110
+6 SEG;ISG016;Gestão de Segurança da Informação;Gest. de Seg. Info.;0;105
+6 SEG;LIN600;Inglês VI;Inglês VI;0;
+6 SEG;TTG102;Projeto de Trabalho de Graduação II;Projeto de Trab. Graduação II;0;101
+1 TCD;ECN008;Economia da Informação, Inovação e Negócios Disruptivos;Eco. da Info. Inov. e Neg. Disr.;0;802
+1 TCD;EPG014;Gestão Ágil de Projetos;Gestão Ágil de Projetos;0;802
+1 TCD;ICD001;Princípios de Ciência de Dados;Princípios de Ciência de Dados;0;104
+1 TCD;ICD002;Algoritmos e Introdução à Computação;Alg. e Int. à Computação;0;102
+1 TCD;ING013;Inglês I;Inglês I;0;802
+1 TCD;MAT016;Matemática Básica;Matemática Básica;0;802
+1 TCD;MPC006;Metodologia da Pesquisa Científico-Tecnológica;Met. da Pesquisa Cien.-Tec.;0;106
+1 TCD;MPC007;Produção de Textos Acadêmico-Científicos I;Produção Textos Acadêmico-Cient. I;0;802
+2 TCD;EST023;Estatística Descritiva;Estatística Descritiva;0;
+2 TCD;ICD003;Ciência de Dados e Marketing Digital;Ciência de Dados e Marketing Digital;0;109
+2 TCD;IED003;Estrutura de Dados;Estrutura de Dados;0;
+2 TCD;ING014;Inglês II;Inglês II;0;
+2 TCD;MAG003;Álgebra Linear;Álgebra Linear;0;
+2 TCD;MPC008;Produção de Textos Acadêmico-Científicos II;Produção Textos Acadêmico-Cient. II;0;
+2 TCD;PCD001;Projeto Integrador I;Projeto Integrador I;0;102
+3 TCD;EST024;Estatística Indutiva;Estatística Indutiva;0;
+3 TCD;ICD004;Análise de Algoritmos;Análise de Algoritmos;0;
+3 TCD;ING015;Inglês III;Inglês III;0;
+3 TCD;LCD001;Linguagens e seus Códigos I;Linguagens e Códigos I;0;
+3 TCD;MAT017;Cálculo;Cálculo;0;
+3 TCD;PCD002;Projeto Integrador II;Projeto Integrador II;0;
+3 TCD;RHL007;Empreendedorismo e Transformação Digital;Empreendedorismo e Transform. Dig.;0;
+4 TCD;EST025;Teoria do Aprendizado Estatístico;Teoria do Aprendizado Estatístico;0;
+4 TCD;IBD012;Bancos e Armazéns de Dados;Banco de Dados;0;
+4 TCD;ICD005;Inteligência Computacional;Inteligência Computacional;0;105
+4 TCD;ING016;Inglês IV;Inglês IV;0;
+4 TCD;LCD002;Linguagens e seus Códigos II;Linguagens e Códigos II;0;
+4 TCD;MAT018;Lógica Matemática;Lógica Matemática;0;
+4 TCD;PCD003;Projeto Integrador III;Projeto Integrador III;0;
+5 TCD;IBD013;Banco de Dados Não Relacionais;BD Não Relacional;0;
+5 TCD;ICD006;Aprendizado de Máquina I;Aprendizado de Máquina I;0;
+5 TCD;ICD008;Introdução a Ciência Cognitiva;Introdução a Ciência Cognitiva;0;110
+5 TCD;ICD009;Otimização Combinatória;Otimização Combinatória;0;103
+5 TCD;ING017;Inglês V;Inglês V;0;
+5 TCD;LCD003;Processamento de Linguagem Natural;Process. de Ling. Natural;0;
+5 TCD;PCD004;Projeto Integrador IV;Projeto Integrador IV;0;
+6 TCD;DDI008;Aspectos Legais e Éticos em Ciência de Dados;Aspectos Legais e Éticos em CD;0;
+6 TCD;IAL008;Infraestrutura para Big Data;Infraestrutura para Big Data;0;
+6 TCD;ICD007;Aprendizado de Máquina II;Aprendizado de Máquina II;0;601
+6 TCD;ICD010;Análise Preditiva;Análise Preditiva;0;
+6 TCD;ICD011;Paradigmas e Tecnologias Emergentes em Ciência de Dados;Paradigmas Tec. Emergentes em CD;0;105
+6 TCD;ING018;Inglês VI;Inglês VI;0;
+6 TCD;PCD005;Projeto Integrador V;Projeto Integrador V;0;
+1 ADS;COM141;Comunicação e Expressão;Comunicação e Expressão;0;701
+1 ADS;IAC012;Arquitetura e Organização de Computadores;Arqui. e Org. de Computadores;0;103
+1 ADS;IAL027;Algoritmos e Lógica de Programação;Alg. e Lógica de Prog.;0;103
+1 ADS;IES036;Engenharia de Software I;Engenharia de Software I;0;701
+1 ADS;ING401;Inglês I;Inglês I;0;701
+1 ADS;ISO030;Sistemas Operacionais;Sistemas Operacionais;0;701
+1 ADS;PDS001;Projeto Integrador em Análise e Desenvolvimento de Sistemas I;Projeto Integrador ADS I;0;106
+2 ADS;ISW082;Desenvolvimento Web;Desenvolvimento WEB;0;102
+2 ADS;IBD053;Banco de Dados I;Banco de Dados I;0;
+2 ADS;PDS002;Projeto Integrador em Análise e Desenvolvimento de Sistemas II;Projeto Integrador ADS II;0;
+2 ADS;IES037;Engenharia de Software II;Engenharia de Software II;0;
+2 ADS;ING402;Inglês II;Inglês II;0;
+2 ADS;ILP215;Linguagem de Programação I;Ling. de Prog. I;0;
+2 ADS;ISG041;Compliance e Segurança da Informação;Compliance e Seg. Info.;0;
+3 ADS;CEF100;Economia e Finanças;Economia e Finanças;0;
+3 ADS;IES200;Engenharia de Software II;Engenharia de Software II;0;
+3 ADS;MET100;Estatística Aplicada;Estatística Aplicada;0;
+3 ADS;IED001;Estruturas de Dados;Estrutura de Dados;0;
+3 ADS;LIN300;Inglês III;Inglês III;0;
+3 ADS;IHC001;Interação Humano Computador;Interação Humano Computador;0;
+3 ADS;ISO100;Sistemas Operacionais I;Sistemas Operacionais I;0;
+3 ADS;HST002;Sociedade e Tecnologia;Sociedade e Tecnologia;0;
+4 ADS;IBD002;Banco de Dados;Banco de Dados;0;104
+4 ADS;ILP540;Eletiva - Linguagem de Programação IV - INTERNET;Ling. de Prog. IV - Internet;0;
+4 ADS;IES300;Engenharia de Software III;Engenharia de Software III;0;
+4 ADS;LIN400;Inglês IV;Inglês IV;0;
+4 ADS;TTG001;Metodologia da Pesquisa Científico-Tecnológica;Met. da Pesquisa Cien.-Tec.;0;
+4 ADS;ILP007;Programação Orientada a Objetos;Prog. Orientada a Objetos;0;106
+4 ADS;ISO200;Sistemas Operacionais II;Sistemas Operacionais II;0;
+5 ADS;ILP508;Eletiva - Programação WEB;Programação WEB;0;105
+5 ADS;LIN500;Inglês V;Inglês V;0;
+5 ADS;IBD100;Laboratório de Banco de Dados (Escolha 1);Laboratório de BD;0;
+5 ADS;IES301;Laboratório de Engenharia de Software;Laboratório de Eng. de Software;0;108
+5 ADS;MPL001;Programação Linear e Aplicações;Prog. Linear e Aplicações;0;
+5 ADS;IRC008;Redes de Computadores;Redes de Computadores;0;110
+5 ADS;ISG003;Segurança da Informação;Segurança da Informação;0;
+6 ADS;CEE002;Empreendedorismo;Empreendedorismo;0;
+6 ADS;HSO003;Ética e Responsabilidade Profissional;Ética e Resp. Profissional;0;
+6 ADS;AGR101;Gestão de Equipes;Gestão de Equipes;0;
+6 ADS;AGO005;Gestão de Projetos;Gestão de Projetos;0;
+6 ADS;ITI004;Gestão e Governança de Tecnologia da Informação;Gestão e Governança de TI;0;
+6 ADS;LIN600;Inglês VI;Inglês VI;0;
+6 ADS;IIA002;Inteligência Artificial (Escolha 3);Inteligência Artificial;0;601
+6 ADS;ITE002;Tópicos Especiais em Informática (Escolha 2);Tópicos Especiais em Informática;0;
+1 AMS;IAL021;Projeto Integrador I;Projeto Integrador I;0;
+1 AMS;IBD034;Técnicas Avançadas de Banco de Dados Relacional e Não Relacional;Tec. Avançadas BD Rel. e Não Rel.;0;
+1 AMS;IED008;Estruturas de Dados;Estrutura de Dados;0;
+1 AMS;IES020;Engenharia de Software;Engenharia de Software;0;
+1 AMS;IHC008;Interação Humano Computador;Interação Humano Computador;0;
+1 AMS;ILP063;Técnicas Avançadas de Programação;Tec. Avançadas Programação;0;
+1 AMS;ILP065;Técnicas Avançadas de Programação Web e Mobile;Tec. Avançada Prog. WEB e Mobile;0;
+1 AMS;INE003;Inteligência Corporativa e Modelos de Negócios na Era Digital;Inteligên. Corp. Modelo de Negócios;0;
+1 AMS;INE004;Gestão Ágil de Projetos de Software;Gestão Ágil de Projetos de Software;0;
+1 AMS;ISO016;Organização de Computadores e Sistemas Operacionais;Organização de Computadores e SO;0;
+1 AMS;LIN041;Língua Inglesa I;Língua Inglesa I;0;
+1 AMS;MAT028;Matemática Discreta;Matemática Discreta;0;
+2 AMS;BDN007;Business Intelligence e Big Data;Business Intelligence e Big Data;0;
+2 AMS;EST042;Estatística Aplicada;Estatística Aplicada;0;
+2 AMS;IAL022;Projeto Integrador II;Projeto Integrador II;0;
+2 AMS;IAL023;Sistemas Distribuídos Aplicado à Internet das Coisas;Sistemas Dist. Aplic. à IoT;0;
+2 AMS;IAL024;Integração e Entrega Contínua (DevOps);Integra. Entrega Contínua (DevOps);0;
+2 AMS;IIA012;Inteligência Artificial e Aprendizagem de Máquina;IA e Machine Learning;0;
+2 AMS;IMP004;Modelagem de Padrões de Projetos;Model. Padr. Projetos;0;
+2 AMS;ISG026;Segurança e Defesa Cibernética;Seg. e Defesa Cibernética;0;
+2 AMS;ISI022;Sistema de Informação e Tecnologias Emergentes;Sist. de Info. e Tec. Emergentes;0;
+2 AMS;ISW044;Programação Multiplataforma;Programação Multiplataforma;0;
+2 AMS;ISW046;Computação em Nuvem;Computação em Nuvem;0;
+2 AMS;LIN042;Língua Inglesa II;Língua Inglesa II;0;
